@@ -1,7 +1,417 @@
 {
-  "generated_at": "2026-12-24T07:47:37.878423+00:00",
-  "total": 128,
+  "generated_at": "2026-12-24T09:45:40.827608+00:00",
+  "total": 129,
   "events": [
+    {
+      "id": "3b0a417477c6df12870fd2607a557ae8082d4a4d7cff94c9fd06750c11204ca7",
+      "title": "12월 24일 쏠퀴즈 정답 ‘사인 앤드 트레이드’…퀴즈팡팡·H포인트도 - 비건뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85bmRpTEItbjhUcHpGc1B2OGx0dkJCY3dKaUhzWF9kQXFzLVlsUnJyZUFIbFo5Nm5GR1NqM2VQSEJSWE1jUXVoWWljbEFSVkl3Skl4WDlGVENSYmxPaGxuMDZxUFJ6NzZI?oc=5",
+      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
+      "discovered_at": "2026-12-24T09:45:40.825570+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "2b6be2e570aeda1ab2313a00db41cb8943f6fea435c133f7a8bb7b602eb4236c",
+      "title": "삼성증권, 모니모 신규 고객 유치 나선다… 가입하면 모니머니 5000원 지급 - Korea IT Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vWmxIY2EzMTNkeTRLNUZ2eGJuQS03UEJPallKNnpNYV9BM1hOczJCTDlpdmtIajUtSFZzUS02NVZxLWlnREZsaUJNREd6TUhSMFlnN1FyRHVQZlJqYmZzMGx4blAzRWZRQWtFS29UMW8?oc=5",
+      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
+      "discovered_at": "2026-12-24T09:45:40.824547+00:00",
+      "category": "가입/혜택",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "fc487f2f03f747f148265b6b6fe48630a6a3bd31c7478cb6944dc3d699279c29",
+      "title": "신한 슈퍼SOL 쏠퀴즈 정답 12월 24일, FA 선수 이적 방식은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwaDFTSHA5Vnh0VlFPTUV1YXltdXRGblljZDFFNnE5NVBPQTNpd09Idnp3cThJR29sN0ktNnpfcGthVnAzYWxrM3pRcFh4X3g2Yi1fZG5B?oc=5",
+      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
+      "discovered_at": "2026-12-24T09:45:40.821819+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "dea32dacc3d24becabb091575836b085aacb4ce28835644adf01a37a5a49a692",
+      "title": "삼성증권, 모니모 신규 가입 고객에 모니머니 5000원 지급 - 워크투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mTVMyemJGUEpIcVZqWWQzM3ZUUGlmQVNvTHFoQWZlQzlfTHpsbDAzRFhHTFFsOUtGOHlsVFNIRW1UYUVVTTFUcWNjUENDNE5TZXZRWDkyZEdCNzRkRXh2UWxkeHpTRFEzcWRTQQ?oc=5",
+      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
+      "discovered_at": "2026-12-24T09:45:40.819484+00:00",
+      "category": "가입/혜택",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "9414b3e34ee639fe91eb51c9e153f84b45f148b70a2cd6ecb64f4c783b1d0c51",
+      "title": "삼성증권, 모니모 신규 가입 고객에 5000원 지급…연말까지 이벤트 진행 - 직썰",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SUzBGaXhld2p4UzB2ZXFSQjlkZFNFMW5vUUd4eUJyS1k2NnRjV1hVcWVjNzNJeDY4SGltbm52Rm85ZnBBZW9KdXdKY3lLblRrSDI2R3I5eFpjbVlaSlgyaktkUzAxLVdK0gFsQVVfeXFMTzBSbnFDNm96LUV6OGZCd0dZbi1nRDZESnRMUkF0cjRnUjJUMzF2ME02c0FEdHduNzBUdVh2TkF2dGEtYXpJSm84ZXFvZjktaHg5U09RMlRmQlpVVi1VTV9kZEZMVGRxWng1T2hu?oc=5",
+      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
+      "discovered_at": "2026-12-24T09:45:40.818414+00:00",
+      "category": "가입/혜택",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "969bf9464fe550855e930220c6d8a3589a942f64c4b4aabe7cb29ff6146aa826",
+      "title": "삼성증권, 연말끼지 모니모 신규 가입 고객 전원에 5000원 지급 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjMWlnU2N4YmJ0cjRVSWhoZDFDbEdSSGtjRnhWNFA1MWcwWjBCZzV2VDd2RzdnZ3BCNm9zcGplVzJqUDRVaDlSTk03VW1HZGpiV3VMRzZOZjR5RXRo?oc=5",
+      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
+      "discovered_at": "2026-12-24T09:45:40.817399+00:00",
+      "category": "가입/혜택",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "c542a9a0d0ecd6baf53ed46309a5e827112fdf6a9d3187bc8e574ce46e51dbeb",
+      "title": "GALAX 공식채널 한 곳만 팔로우해도 응모…클릭나라, 네이버페이 증정 이벤트 - 뉴스탭",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13VDhyQ2d5VC14Nm9aRW11RFJLRWxySHZCT0lldlhFaGVVVTI3cDktWms2QlFpVFo0Q19MSVpYdVlrZjFMN3VvTklmcE9jRlhkMENhU2xYLVV2TUZXRW1KRlB0Rm1EX3p4cVEyXw?oc=5",
+      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
+      "discovered_at": "2026-12-24T09:45:40.815470+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "85f57b0a03778c07832bc973080151d0fa8f5674f6238c52a42ad0392f3a0251",
+      "title": "삼성증권, '모니모 신규 가입 이벤트'...미래에셋증권 등 他 증권사는? - 초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05TEFjeTlweUFhYXJaMmdRRE1IV3EwQUNBTG1HQzE0ZDNuUEZSc2tmNGw4OWhIVXE4Uzc1OHdYVXZuSGswWHJJbzA3dFJQYmY5ZXBoS1pqNTZ5Wmw4dF95bTJzQzF0ZEgzcFBENUtTUHnSAXNBVV95cUxQYnJfLU1jZ2k3ZFB6MEptc2ZuQUZYVm5kZjZxTk4yeDBTdDB0NnVQMXpVc0FzZzNqOGh0MmVCUlNEVWNuOFdFZjFJempQT21wM09OVFBZbUVMbGpDcXg0TXpKUXJYUlA4bmRPRFJiMHljNzZ3?oc=5",
+      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
+      "discovered_at": "2026-12-24T09:45:40.812779+00:00",
+      "category": "가입/혜택",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "fb4d94576cb63261cb1e78be2a73a1debbb8eb08be009317e6f0fa9b3e8ce064",
+      "title": "캐시워크 돈버는퀴즈 정답 12월 23일, 키토선생 저당 땅콩버터 빈칸은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1aGF3TnJPVy1DdkQ5NzM4MVpHMEJxQUpVdlZ2MXNZSlFYekUxWC1rVVZuUUpvcHdOcXVHM0gzLTM0TGFzNVlyM1F3RnlOU3dUV01uV1pR?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.810240+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-23",
+      "answer_hint": ""
+    },
+    {
+      "id": "0315b1d346b54385ed0221204c9e323bcdf0655377ccde5942fa5acc0e04c0f6",
+      "title": "KB스타뱅킹 스타퀴즈 정답 12월 24일, 익숙한 대상 선호 심리 편향은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvXzk5R0F0Vm9SYWhIM1JZekEyeGk5ZVE2UnpnTktjZVRwdUdrUjc0VU5yLTRLaFJ3bTNnTmtYMUprSUQxZGRUODJ2Y2FOUHJ5cGlfZXJR?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.804892+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "9b82e3219e7b5323f659e53e5dd857936bd8c2890e78cfd6c9619da4e8c1ed62",
+      "title": "신한 슈퍼SOL 출석퀴즈 정답 12월 24일, SOL페이 고향사랑기부 혜택은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVl9iYWtXWFFJUDZYWHdOMDlGbWpmMV9Jb3JOeU9KRHFxWUVfZkstWmRYZTRhUXg5cDFtNUNsRm40UDR3ZUE2UDhhTnlTVkJLakNuTm9R?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.801950+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "f66f635ad4de1b97d74635b7e5b099c6c324dbcce21ff00145c98c660b7b1165",
+      "title": "카카오뱅크 AI 이모지 퀴즈 정답 (낮 12시) - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mSFRRNTRPT3dfVXViQ0dxaUh0QTFvQWlfMDI0RjhzYzVPdVdCemNzWXVwM2VpeTlNWk1ZNlM4SzE3Q093Z2cyMWpyY1N0UGZBQlN6Sl9B?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.797959+00:00",
+      "category": "퀴즈",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "b6aa5d8fad9460dc6bb1e5a7d958e1faa4a906d17c9ee045e87e3a830b8685a4",
+      "title": "토스 행운퀴즈 정답 12월 24일 - bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jSzgtcy1sdTVZekJPdmI2ZnNaNTd2N0c2LVh3ck9MNG1RVXZwVTVRb0o1V1FkQVMzX0hDQ3U5Y0plQ2JHUjdyQkZlM3kzeVp6ejl0ZlhnUThMUHhBdmhkRjE3OVk?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.770062+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "92b4d022e33a62643d6446e5a35830b4cd11ac21f30ec3ce443da052d830b697",
+      "title": "KB Pay 오늘의 퀴즈 정답 12월 24일, KB PRIME 체크카드 경품 아닌 것은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92dTBkczk2YnhuaThpbE1FQXFrbTRwakRXMUJaVmVVMHptQll6dVFkVEhuTHpJS3ZFbUV2Ml9IbENGbG04Zk5tYzFhei14dHBpeGwwa0R3?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.767752+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "89b7ce02c6a5ddc4a72a0d13636095d23423b6c1f6b7c02e92f5c65f8c4be201",
+      "title": "쏠퀴즈 정답 12월 24일 - bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OQXc0RnpzdlMydUVRTm5LVzVaRUFCLWMzTldkeHFYNGo4Rl8xdm1wT3lxVVFuYWlIWmNQa2s1YW94cW15cHlGTlV2bE1XSlEyekVRUnF2djJBVkZ3elFlQzdVcGs?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.452517+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "70aca428ae18479de6dc6765aa803ac28711810d0381446c1a4f0205526c5f5f",
+      "title": "[N잡 앱테크] KB Pay, 12월24일 'KB스타뱅킹 스타퀴즈' 오늘의 퀴즈 정답 - 잡포스트",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LdU9yd1RxN2lfNnFNYl91ZEs5ajdVcnFuSEFTYkk5aE5DMUNqZldGNG11YUZyS0pOVTdnTDNhSENNZUlzZFA0UXVBQ2NQZ2MyLW9JQnQ4LWthcWFwTjUtY0xGMkJMNzd2QnlMVmpB0gFyQVVfeXFMTXlwZTFIemZZc0F0TXY5cjRZbVNRS04zQ2l6Mnduc2JEZzZDVEhJN1hkenpBVHgybk9udklXX2xGTmh5MTh4UF9SWUxzcDNWYktReXdZbWFtcVhxTDRQTGpxc3RjOWZaczJuMnpPSG42U1hB?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.451369+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "30fc9920faff72a7440bc871df44133426a95e42593ac39b100dcce2b2e974c2",
+      "title": "카카오페이 퀴즈타임 정답 12월 24일, 고향사랑기부 답례품 금액은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuZ0c1WHlDUXAzZ2tMOHZieS00R21QTk5POEs4ZGZNMG5jV0M4VFF1bHk3NzZkZUZRVjdlMk1kZlJiYW1jU0xCWGtmam1wbVRFZmN5enV3?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.450300+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "05ea7c4e28d18c5ddb3d670e7095d947489b2c38f97c70361bdc41a19b01ccd2",
+      "title": "[N잡 앱테크] 신한 쏠퀴즈,12월 24일 오늘의 퀴즈 정답 - 잡포스트",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSVlOX1lwMFh1ZWtuM0RhXzF3Q2JESURpZ3pFTjI1TEtYalFmcTlPUkR2cHg5OVVqTk1LZ1JkeldUUHhWa3ZDOHRJNDhnOF9VNTg2akdQOEF0YXlOaXRlaDZzdlVsOFJPUjN2cml30gFyQVVfeXFMT3Y5Ull3NFl6S3pBbUM3V0NhWlRORFRnRk9mR2ZjbXBXb3hLRldZbFlIdS1aWUJMZGFuaWF5TEhnM3RlYXZadGNaZHh5SVZiUnJObUdNMWlUTElKUzJ3VnNRZHhob2FWYzdTaks4NjJ6amFn?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.449288+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "895d0d2a5648ea2c4c4d2511472e8364a3571791de926bec406ddb0178b9905d",
+      "title": "비트버니 퀴즈 12월 24일 정답은 - 남도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sMkZxR20wTVNoMmdyMDhFMWxvU0FmQlRtaWg3TFJrSzA1c29lUUpQdVNwWXRHdWdVR2pvY3RDbEtVMEJRMmdUSHdFM0FHZHd6bENPTVBBVDlubXlPeVY2M1pRVF9jVlN6R2Z3SdIBcEFVX3lxTE1kSE9fUVNwS05vODM5S082OTRTaExrUjBSQXNTV0hCZUU2LUE2VXR6WUlxMl80Tl9OS0h6LW8wMlNyQ3FmaGZpRV9uMmRLUDdCeERqOGZSZmpULVhLMy00TjdMazVOMXJzczJ2NmhuTFg?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.448154+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": "남도일보"
+    },
+    {
+      "id": "a607cea2bc8608da3474bd1a0d5e6ea1c85722d69182f7e57ef10a23a3fe85f1",
+      "title": "토스 행운퀴즈 정답 12월 24일, KT 테이블오더 하25더DAY는? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45RG4xNWlpbXZRY1Y5MDdLVUlEa3h5eEZQaHhkb0ZsNDhKMFF1OHlpclBnUGtJU0Y5X01jRjc1Q2ZjeGw3YUwybVNsaUJRZWEyck5OSkNR?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2026-12-24T09:45:40.446850+00:00",
+      "category": "퀴즈",
+      "deadline": "2026-12-24",
+      "answer_hint": ""
+    },
+    {
+      "id": "523813dd78625261833df75bbcad426f0149b88c746eab7b39120c22c93d137c",
+      "title": "토스 및 네이버 페이왕 관련 이벤트 공유용 게시글(재업)",
+      "url": "https://www.clien.net/service/board/jirum/19147202",
+      "source": "클리앙 알뜰구매 (핫딜/포인트/이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.445760+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "a9ae6e5ca5305e2c4919122eef0038d1bb3cfa16e78e56ca3f5d9cf539ab625b",
+      "title": "[주식회사 노드엑스] [다유] 인스타그램 팔로우 이벤트 - 경품: 신세계 상품권 5만 원권 3명 GS25 모바일 상품권 5천 원권 50명 HOT",
+      "url": "https://events.kr/event.php?id=342",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.444228+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "1b9675b86b4932247699a319c6601edfba94e88299f72d4f1a0716c9a3b37f08",
+      "title": "[KCC 이맥스클럽] [KCC 이맥스클럽] 창호 견적만 받아도 경품이! 스마트견적 럭키티켓 PICK! - 경품: 아웃백 기프트카드 10만원권 (2명), 네이버페이 포인트 5만원권 (3명), 배달의민족 상품권 5만원권 (3명), 투썸플레이스 3만원권 (7명), 교촌치킨 허니콤보 웨지감자 세트 (7명), 올리브영 기프트카드 1만원권 (10명) HOT",
+      "url": "https://events.kr/event.php?id=354",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.440237+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "e0eaf17e0dbbcedaae78c90183444ad46f4a7de18f2b04b05415f34732c238a4",
+      "title": "[사이버한국외대] 밀어서 복권 긁기 EVENT! - 경품: 배달의민족 상품권 3만 원권 HOT",
+      "url": "https://events.kr/event.php?id=361",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.439260+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "609f10e53a67a9a485d03b4543444228b9700b734ced86628db4cae93ee8174c",
+      "title": "[사이버한국외대] [EVENT] 사이버한국외대 NO.1 대학 소문내기 이벤트 - 경품: 배달의민족 상품권 1만 원권 HOT",
+      "url": "https://events.kr/event.php?id=362",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.438248+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "bc166fe4c659d771d91faf00c79c1392212c6dfad406fb421bf449f4b4aa3f57",
+      "title": "[지냄] THE GAMRO FOLLOW EVENT ☕️ - 경품: 스타벅스 TALL 아메리카노 기프티콘 10명 HOT",
+      "url": "https://events.kr/event.php?id=364",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.437186+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "56e5f8bdfd0cd092f4ab4c5ce882f4598c8f2dd6c1ba5a9089a243ed4e32c4a2",
+      "title": "[서민금융진흥원] '청년 모두를 위한 재무상담' 친구 초대(1+1) EVENT! - 경품: 교촌 치킨 반반 한마리 -20팀(한 팀당, 2개) HOT",
+      "url": "https://events.kr/event.php?id=367",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.435695+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "511f04eb0021ec643f9c882fd91ccf31302d87d25f6797a4ceb13d2755347c08",
+      "title": "[환경재단] [환경재단] 함께 쓰는 기후 웹소설 이벤트- 소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다 - 경품: [리워드] 총 20만 원 상당 문화상품권, 각 부문 1명 - 대상 10만 원: 쿨인의 서식지를 지킬 기발한 아이디어를 재미있는 장면으로 풀어낸 한 장 - 인기상 5만 원: 내 페이지를 공유해 하트를 가장 많이 모은 한 장 - 하드캐리상 5만 원: 다음 작가가 이어 가고 싶어지도록 끝맺은 한 장 HOT",
+      "url": "https://events.kr/event.php?id=369",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.434657+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "6f3876a5636cc547597b3d4db62564112425ebdd6755100d2f7f8b846240ad42",
+      "title": "[베리타스커넥트] 🎬 남서울대 랜선 캠퍼스투어 EVENT 💙 - 경품: 네이버페이 포인트 20,000원권 5명 HOT",
+      "url": "https://events.kr/event.php?id=371",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.433608+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "8a757fe5e399acc80c205d41dc1a9013fb01a0fd4e767fc4d2290037f2ae03c1",
+      "title": "[산업교육연구소] [27.01.13] 2027년 기업 재생에너지 구매ㆍ조달 전략과 도입용량 최적화 세미나 HOT",
+      "url": "https://events.kr/event.php?id=372",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.432159+00:00",
+      "category": "추첨",
+      "deadline": "2027-01-13",
+      "answer_hint": ""
+    },
+    {
+      "id": "131ff9792d6b5aaebf81a8cf0214643dc9d57db089f8f15b628139cf03773583",
+      "title": "[지학사] 지학사 산타 지단이에게 소원을 말해봐 HOT",
+      "url": "https://events.kr/event.php?id=374",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.430991+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "b409e2b0f6e3a6e3994b93c39ee9bd1a2759a2d43dcdb2b29eae2ccd174d5d27",
+      "title": "[스낵인터랙티브] [행복얼라이언스]행복상자 캠페인 카드 이벤트, 다이소 모바일상품권 등 다양한 경품!(~12/25) HOT",
+      "url": "https://events.kr/event.php?id=375",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.429882+00:00",
+      "category": "추첨",
+      "deadline": "2026-12-25",
+      "answer_hint": ""
+    },
+    {
+      "id": "28f15cb717a97f43d6c3d006484511352b3d77546b26ce86ce7678790162e492",
+      "title": "[산업교육연구소] [27.01.14] R&D 대전환- AI 기반 자율실험실(Self-Driving Lab) 심층분석- 최적화 구축/활용/실습 5차 세미나 HOT",
+      "url": "https://events.kr/event.php?id=378",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.428767+00:00",
+      "category": "추첨",
+      "deadline": "2027-01-14",
+      "answer_hint": ""
+    },
+    {
+      "id": "b3bcc6c60993b202b61d95c60e88951f594c9d2fa094c5e70b462dfaf5d607a9",
+      "title": "[일산병원] 🎄 국민건강보험 일산병원 유튜브 연말 구독 이벤트 🎅 - 경품: [투썸플레이스] 뉴욕 치즈 피스 케이크 (20명) HOT",
+      "url": "https://events.kr/event.php?id=383",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.427664+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "bf411458d5db435cfab31de5188024afc5e7e2ab8958415a4eea1185314505a9",
+      "title": "[주식회사 마제스타지] [충청남도] 당신의 일상에 태극기를 달아보세요!: 충남 마음배송💌 - 경품: 태극기 네임택 HOT",
+      "url": "https://events.kr/event.php?id=386",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.426629+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "ef448f97ae79065d232f527d4d557124a83d0244c44d26a045ca0cb8ae2ab001",
+      "title": "[한화에어로스페이스] 한화에어로스페이스 '함께, 멀리' 2026 하이라이트 구독 및 댓글 이벤트 (~12/30) - 경품: 📌 이벤트 경품: 벤슨 케이크 모바일 교환권 - 10명 추첨 HOT",
+      "url": "https://events.kr/event.php?id=387",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.425579+00:00",
+      "category": "추첨",
+      "deadline": "2026-12-30",
+      "answer_hint": ""
+    },
+    {
+      "id": "13407c84dcc36361217f8fc7ccff3141036f52603e7d6497e94f97e31fed4a3c",
+      "title": "[산업교육연구소] [27.01.19] [피지컬 AI 혁신] 휴머노이드 대전환을 위한 로봇용 학습데이터 구축과 활용 세미나 HOT",
+      "url": "https://events.kr/event.php?id=388",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.424499+00:00",
+      "category": "추첨",
+      "deadline": "2027-01-19",
+      "answer_hint": ""
+    },
+    {
+      "id": "0956d2d600c0b550e7479762cda77f52c6042fdd7970f4a15cd5dbcd2ac190d3",
+      "title": "[한국여성경제인협회] 한국여성경제인협회 S.H.E.O 감상노트 이벤트! - 경품: 네이버페이 5000원 HOT",
+      "url": "https://events.kr/event.php?id=390",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.423343+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "d4cf9bca1f2dcae2ed7184a4e5f0e4be2911630385a9d60dec937ae0f39507dd",
+      "title": "[한국생명공학연구원 KRIBB] 2026 과학문화 강연 [DNA in BIO] 유튜브 생중계 사전참석자 모집 이벤트 - 경품: 네이버페이 5000원 HOT",
+      "url": "https://events.kr/event.php?id=391",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.387211+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "845ba1478e5c272151da01884c9d40b443200ff618d1aa8636f92ae754f04262",
+      "title": "[기본사회위원회] 기본사회위원회 - 경품: 커피 기프티콘",
+      "url": "https://events.kr/event.php?id=394",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.299419+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "10eb296e1bc3c3c6c26a50befd80824ddd08e09709a6d6556df7b262aa0dfeef",
+      "title": "설문/투표 [주식회사 위더] 💙 한국지식재산보호원 SNS 만족도 조사 이벤트 💙 ~ 12/27",
+      "url": "https://events.kr/event.php?id=376",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2026-12-24T09:45:40.084985+00:00",
+      "category": "설문",
+      "deadline": "2026-12-27",
+      "answer_hint": ""
+    },
     {
       "id": "3014f359bfcf4f9e8b6b4f30cfcfd0d2a4b0af017695eae23d729d9624be2c9a",
       "title": "[네이버페이] 마이카 아이나비 랜덤포",
@@ -413,16 +823,6 @@
       "answer_hint": ""
     },
     {
-      "id": "523813dd78625261833df75bbcad426f0149b88c746eab7b39120c22c93d137c",
-      "title": "토스 및 네이버 페이왕 관련 이벤트 공유용 게시글(재업)",
-      "url": "https://www.clien.net/service/board/jirum/19147202",
-      "source": "클리앙 알뜰구매 (핫딜/포인트/이벤트)",
-      "discovered_at": "2026-12-24T07:40:54.790498+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
       "id": "8abbd2335f85dc15529ceded6c4a2cbd367ab89db186470817b0c8317048bcbb",
       "title": "[지냄] [숙박권 이벤트] 성수동에서 꼭 가봐야 하는 호텔 - 경품: 더 감로 성수점 숙박권 HOT",
       "url": "https://events.kr/event.php?id=379",
@@ -430,196 +830,6 @@
       "discovered_at": "2026-12-24T07:40:53.736576+00:00",
       "category": "추첨",
       "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "a9ae6e5ca5305e2c4919122eef0038d1bb3cfa16e78e56ca3f5d9cf539ab625b",
-      "title": "[주식회사 노드엑스] [다유] 인스타그램 팔로우 이벤트 - 경품: 신세계 상품권 5만 원권 3명 GS25 모바일 상품권 5천 원권 50명 HOT",
-      "url": "https://events.kr/event.php?id=342",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:52.564119+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "1b9675b86b4932247699a319c6601edfba94e88299f72d4f1a0716c9a3b37f08",
-      "title": "[KCC 이맥스클럽] [KCC 이맥스클럽] 창호 견적만 받아도 경품이! 스마트견적 럭키티켓 PICK! - 경품: 아웃백 기프트카드 10만원권 (2명), 네이버페이 포인트 5만원권 (3명), 배달의민족 상품권 5만원권 (3명), 투썸플레이스 3만원권 (7명), 교촌치킨 허니콤보 웨지감자 세트 (7명), 올리브영 기프트카드 1만원권 (10명) HOT",
-      "url": "https://events.kr/event.php?id=354",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:51.409006+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "e0eaf17e0dbbcedaae78c90183444ad46f4a7de18f2b04b05415f34732c238a4",
-      "title": "[사이버한국외대] 밀어서 복권 긁기 EVENT! - 경품: 배달의민족 상품권 3만 원권 HOT",
-      "url": "https://events.kr/event.php?id=361",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:50.334001+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "609f10e53a67a9a485d03b4543444228b9700b734ced86628db4cae93ee8174c",
-      "title": "[사이버한국외대] [EVENT] 사이버한국외대 NO.1 대학 소문내기 이벤트 - 경품: 배달의민족 상품권 1만 원권 HOT",
-      "url": "https://events.kr/event.php?id=362",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:49.241254+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "bc166fe4c659d771d91faf00c79c1392212c6dfad406fb421bf449f4b4aa3f57",
-      "title": "[지냄] THE GAMRO FOLLOW EVENT ☕️ - 경품: 스타벅스 TALL 아메리카노 기프티콘 10명 HOT",
-      "url": "https://events.kr/event.php?id=364",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:48.149052+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "56e5f8bdfd0cd092f4ab4c5ce882f4598c8f2dd6c1ba5a9089a243ed4e32c4a2",
-      "title": "[서민금융진흥원] '청년 모두를 위한 재무상담' 친구 초대(1+1) EVENT! - 경품: 교촌 치킨 반반 한마리 -20팀(한 팀당, 2개) HOT",
-      "url": "https://events.kr/event.php?id=367",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:47.071321+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "511f04eb0021ec643f9c882fd91ccf31302d87d25f6797a4ceb13d2755347c08",
-      "title": "[환경재단] [환경재단] 함께 쓰는 기후 웹소설 이벤트- 소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다 - 경품: [리워드] 총 20만 원 상당 문화상품권, 각 부문 1명 - 대상 10만 원: 쿨인의 서식지를 지킬 기발한 아이디어를 재미있는 장면으로 풀어낸 한 장 - 인기상 5만 원: 내 페이지를 공유해 하트를 가장 많이 모은 한 장 - 하드캐리상 5만 원: 다음 작가가 이어 가고 싶어지도록 끝맺은 한 장 HOT",
-      "url": "https://events.kr/event.php?id=369",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:45.951144+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "6f3876a5636cc547597b3d4db62564112425ebdd6755100d2f7f8b846240ad42",
-      "title": "[베리타스커넥트] 🎬 남서울대 랜선 캠퍼스투어 EVENT 💙 - 경품: 네이버페이 포인트 20,000원권 5명 HOT",
-      "url": "https://events.kr/event.php?id=371",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:44.855029+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "8a757fe5e399acc80c205d41dc1a9013fb01a0fd4e767fc4d2290037f2ae03c1",
-      "title": "[산업교육연구소] [27.01.13] 2027년 기업 재생에너지 구매ㆍ조달 전략과 도입용량 최적화 세미나 HOT",
-      "url": "https://events.kr/event.php?id=372",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:43.670872+00:00",
-      "category": "추첨",
-      "deadline": "2027-01-13",
-      "answer_hint": ""
-    },
-    {
-      "id": "131ff9792d6b5aaebf81a8cf0214643dc9d57db089f8f15b628139cf03773583",
-      "title": "[지학사] 지학사 산타 지단이에게 소원을 말해봐 HOT",
-      "url": "https://events.kr/event.php?id=374",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:42.608405+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "b409e2b0f6e3a6e3994b93c39ee9bd1a2759a2d43dcdb2b29eae2ccd174d5d27",
-      "title": "[스낵인터랙티브] [행복얼라이언스]행복상자 캠페인 카드 이벤트, 다이소 모바일상품권 등 다양한 경품!(~12/25) HOT",
-      "url": "https://events.kr/event.php?id=375",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:41.547733+00:00",
-      "category": "추첨",
-      "deadline": "2026-12-25",
-      "answer_hint": ""
-    },
-    {
-      "id": "28f15cb717a97f43d6c3d006484511352b3d77546b26ce86ce7678790162e492",
-      "title": "[산업교육연구소] [27.01.14] R&D 대전환- AI 기반 자율실험실(Self-Driving Lab) 심층분석- 최적화 구축/활용/실습 5차 세미나 HOT",
-      "url": "https://events.kr/event.php?id=378",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:40.356244+00:00",
-      "category": "추첨",
-      "deadline": "2027-01-14",
-      "answer_hint": ""
-    },
-    {
-      "id": "b3bcc6c60993b202b61d95c60e88951f594c9d2fa094c5e70b462dfaf5d607a9",
-      "title": "[일산병원] 🎄 국민건강보험 일산병원 유튜브 연말 구독 이벤트 🎅 - 경품: [투썸플레이스] 뉴욕 치즈 피스 케이크 (20명) HOT",
-      "url": "https://events.kr/event.php?id=383",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:39.320529+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "bf411458d5db435cfab31de5188024afc5e7e2ab8958415a4eea1185314505a9",
-      "title": "[주식회사 마제스타지] [충청남도] 당신의 일상에 태극기를 달아보세요!: 충남 마음배송💌 - 경품: 태극기 네임택 HOT",
-      "url": "https://events.kr/event.php?id=386",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:38.272824+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "ef448f97ae79065d232f527d4d557124a83d0244c44d26a045ca0cb8ae2ab001",
-      "title": "[한화에어로스페이스] 한화에어로스페이스 '함께, 멀리' 2026 하이라이트 구독 및 댓글 이벤트 (~12/30) - 경품: 📌 이벤트 경품: 벤슨 케이크 모바일 교환권 - 10명 추첨 HOT",
-      "url": "https://events.kr/event.php?id=387",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:36.909158+00:00",
-      "category": "추첨",
-      "deadline": "2026-12-30",
-      "answer_hint": ""
-    },
-    {
-      "id": "13407c84dcc36361217f8fc7ccff3141036f52603e7d6497e94f97e31fed4a3c",
-      "title": "[산업교육연구소] [27.01.19] [피지컬 AI 혁신] 휴머노이드 대전환을 위한 로봇용 학습데이터 구축과 활용 세미나 HOT",
-      "url": "https://events.kr/event.php?id=388",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:35.472303+00:00",
-      "category": "추첨",
-      "deadline": "2027-01-19",
-      "answer_hint": ""
-    },
-    {
-      "id": "0956d2d600c0b550e7479762cda77f52c6042fdd7970f4a15cd5dbcd2ac190d3",
-      "title": "[한국여성경제인협회] 한국여성경제인협회 S.H.E.O 감상노트 이벤트! - 경품: 네이버페이 5000원 HOT",
-      "url": "https://events.kr/event.php?id=390",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:34.432189+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "d4cf9bca1f2dcae2ed7184a4e5f0e4be2911630385a9d60dec937ae0f39507dd",
-      "title": "[한국생명공학연구원 KRIBB] 2026 과학문화 강연 [DNA in BIO] 유튜브 생중계 사전참석자 모집 이벤트 - 경품: 네이버페이 5000원 HOT",
-      "url": "https://events.kr/event.php?id=391",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:33.151476+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "10eb296e1bc3c3c6c26a50befd80824ddd08e09709a6d6556df7b262aa0dfeef",
-      "title": "설문/투표 [주식회사 위더] 💙 한국지식재산보호원 SNS 만족도 조사 이벤트 💙 ~ 12/27",
-      "url": "https://events.kr/event.php?id=376",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2026-12-24T07:40:31.908061+00:00",
-      "category": "설문",
-      "deadline": "2026-12-27",
       "answer_hint": ""
     },
     {
@@ -1013,196 +1223,6 @@
       "answer_hint": ""
     },
     {
-      "id": "3b0a417477c6df12870fd2607a557ae8082d4a4d7cff94c9fd06750c11204ca7",
-      "title": "12월 24일 쏠퀴즈 정답 ‘사인 앤드 트레이드’…퀴즈팡팡·H포인트도 - 비건뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85bmRpTEItbjhUcHpGc1B2OGx0dkJCY3dKaUhzWF9kQXFzLVlsUnJyZUFIbFo5Nm5GR1NqM2VQSEJSWE1jUXVoWWljbEFSVkl3Skl4WDlGVENSYmxPaGxuMDZxUFJ6NzZI?oc=5",
-      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
-      "discovered_at": "2026-12-24T07:33:23.584333+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "2b6be2e570aeda1ab2313a00db41cb8943f6fea435c133f7a8bb7b602eb4236c",
-      "title": "삼성증권, 모니모 신규 고객 유치 나선다… 가입하면 모니머니 5000원 지급 - Korea IT Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vWmxIY2EzMTNkeTRLNUZ2eGJuQS03UEJPallKNnpNYV9BM1hOczJCTDlpdmtIajUtSFZzUS02NVZxLWlnREZsaUJNREd6TUhSMFlnN1FyRHVQZlJqYmZzMGx4blAzRWZRQWtFS29UMW8?oc=5",
-      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
-      "discovered_at": "2026-12-24T07:33:22.315269+00:00",
-      "category": "가입/혜택",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "fc487f2f03f747f148265b6b6fe48630a6a3bd31c7478cb6944dc3d699279c29",
-      "title": "신한 슈퍼SOL 쏠퀴즈 정답 12월 24일, FA 선수 이적 방식은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwaDFTSHA5Vnh0VlFPTUV1YXltdXRGblljZDFFNnE5NVBPQTNpd09Idnp3cThJR29sN0ktNnpfcGthVnAzYWxrM3pRcFh4X3g2Yi1fZG5B?oc=5",
-      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
-      "discovered_at": "2026-12-24T07:33:20.889959+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "dea32dacc3d24becabb091575836b085aacb4ce28835644adf01a37a5a49a692",
-      "title": "삼성증권, 모니모 신규 가입 고객에 모니머니 5000원 지급 - 워크투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mTVMyemJGUEpIcVZqWWQzM3ZUUGlmQVNvTHFoQWZlQzlfTHpsbDAzRFhHTFFsOUtGOHlsVFNIRW1UYUVVTTFUcWNjUENDNE5TZXZRWDkyZEdCNzRkRXh2UWxkeHpTRFEzcWRTQQ?oc=5",
-      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
-      "discovered_at": "2026-12-24T07:33:19.826855+00:00",
-      "category": "가입/혜택",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "9414b3e34ee639fe91eb51c9e153f84b45f148b70a2cd6ecb64f4c783b1d0c51",
-      "title": "삼성증권, 모니모 신규 가입 고객에 5000원 지급…연말까지 이벤트 진행 - 직썰",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SUzBGaXhld2p4UzB2ZXFSQjlkZFNFMW5vUUd4eUJyS1k2NnRjV1hVcWVjNzNJeDY4SGltbm52Rm85ZnBBZW9KdXdKY3lLblRrSDI2R3I5eFpjbVlaSlgyaktkUzAxLVdK0gFsQVVfeXFMTzBSbnFDNm96LUV6OGZCd0dZbi1nRDZESnRMUkF0cjRnUjJUMzF2ME02c0FEdHduNzBUdVh2TkF2dGEtYXpJSm84ZXFvZjktaHg5U09RMlRmQlpVVi1VTV9kZEZMVGRxWng1T2hu?oc=5",
-      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
-      "discovered_at": "2026-12-24T07:33:18.673820+00:00",
-      "category": "가입/혜택",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "c542a9a0d0ecd6baf53ed46309a5e827112fdf6a9d3187bc8e574ce46e51dbeb",
-      "title": "GALAX 공식채널 한 곳만 팔로우해도 응모…클릭나라, 네이버페이 증정 이벤트 - 뉴스탭",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13VDhyQ2d5VC14Nm9aRW11RFJLRWxySHZCT0lldlhFaGVVVTI3cDktWms2QlFpVFo0Q19MSVpYdVlrZjFMN3VvTklmcE9jRlhkMENhU2xYLVV2TUZXRW1KRlB0Rm1EX3p4cVEyXw?oc=5",
-      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
-      "discovered_at": "2026-12-24T07:33:17.505717+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "969bf9464fe550855e930220c6d8a3589a942f64c4b4aabe7cb29ff6146aa826",
-      "title": "삼성증권, 연말끼지 모니모 신규 가입 고객 전원에 5000원 지급 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjMWlnU2N4YmJ0cjRVSWhoZDFDbEdSSGtjRnhWNFA1MWcwWjBCZzV2VDd2RzdnZ3BCNm9zcGplVzJqUDRVaDlSTk03VW1HZGpiV3VMRzZOZjR5RXRo?oc=5",
-      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
-      "discovered_at": "2026-12-24T07:33:16.460846+00:00",
-      "category": "가입/혜택",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "85f57b0a03778c07832bc973080151d0fa8f5674f6238c52a42ad0392f3a0251",
-      "title": "삼성증권, '모니모 신규 가입 이벤트'...미래에셋증권 등 他 증권사는? - 초이스경제",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05TEFjeTlweUFhYXJaMmdRRE1IV3EwQUNBTG1HQzE0ZDNuUEZSc2tmNGw4OWhIVXE4Uzc1OHdYVXZuSGswWHJJbzA3dFJQYmY5ZXBoS1pqNTZ5Wmw4dF95bTJzQzF0ZEgzcFBENUtTUHnSAXNBVV95cUxQYnJfLU1jZ2k3ZFB6MEptc2ZuQUZYVm5kZjZxTk4yeDBTdDB0NnVQMXpVc0FzZzNqOGh0MmVCUlNEVWNuOFdFZjFJempQT21wM09OVFBZbUVMbGpDcXg0TXpKUXJYUlA4bmRPRFJiMHljNzZ3?oc=5",
-      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
-      "discovered_at": "2026-12-24T07:33:15.342490+00:00",
-      "category": "가입/혜택",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "0315b1d346b54385ed0221204c9e323bcdf0655377ccde5942fa5acc0e04c0f6",
-      "title": "KB스타뱅킹 스타퀴즈 정답 12월 24일, 익숙한 대상 선호 심리 편향은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvXzk5R0F0Vm9SYWhIM1JZekEyeGk5ZVE2UnpnTktjZVRwdUdrUjc0VU5yLTRLaFJ3bTNnTmtYMUprSUQxZGRUODJ2Y2FOUHJ5cGlfZXJR?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:14.234540+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "fb4d94576cb63261cb1e78be2a73a1debbb8eb08be009317e6f0fa9b3e8ce064",
-      "title": "캐시워크 돈버는퀴즈 정답 12월 23일, 키토선생 저당 땅콩버터 빈칸은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1aGF3TnJPVy1DdkQ5NzM4MVpHMEJxQUpVdlZ2MXNZSlFYekUxWC1rVVZuUUpvcHdOcXVHM0gzLTM0TGFzNVlyM1F3RnlOU3dUV01uV1pR?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:13.157925+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-23",
-      "answer_hint": ""
-    },
-    {
-      "id": "9b82e3219e7b5323f659e53e5dd857936bd8c2890e78cfd6c9619da4e8c1ed62",
-      "title": "신한 슈퍼SOL 출석퀴즈 정답 12월 24일, SOL페이 고향사랑기부 혜택은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVl9iYWtXWFFJUDZYWHdOMDlGbWpmMV9Jb3JOeU9KRHFxWUVfZkstWmRYZTRhUXg5cDFtNUNsRm40UDR3ZUE2UDhhTnlTVkJLakNuTm9R?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:11.981752+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "f66f635ad4de1b97d74635b7e5b099c6c324dbcce21ff00145c98c660b7b1165",
-      "title": "카카오뱅크 AI 이모지 퀴즈 정답 (낮 12시) - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mSFRRNTRPT3dfVXViQ0dxaUh0QTFvQWlfMDI0RjhzYzVPdVdCemNzWXVwM2VpeTlNWk1ZNlM4SzE3Q093Z2cyMWpyY1N0UGZBQlN6Sl9B?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:10.880189+00:00",
-      "category": "퀴즈",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "89b7ce02c6a5ddc4a72a0d13636095d23423b6c1f6b7c02e92f5c65f8c4be201",
-      "title": "쏠퀴즈 정답 12월 24일 - bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OQXc0RnpzdlMydUVRTm5LVzVaRUFCLWMzTldkeHFYNGo4Rl8xdm1wT3lxVVFuYWlIWmNQa2s1YW94cW15cHlGTlV2bE1XSlEyekVRUnF2djJBVkZ3elFlQzdVcGs?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:09.767768+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "b6aa5d8fad9460dc6bb1e5a7d958e1faa4a906d17c9ee045e87e3a830b8685a4",
-      "title": "토스 행운퀴즈 정답 12월 24일 - bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jSzgtcy1sdTVZekJPdmI2ZnNaNTd2N0c2LVh3ck9MNG1RVXZwVTVRb0o1V1FkQVMzX0hDQ3U5Y0plQ2JHUjdyQkZlM3kzeVp6ejl0ZlhnUThMUHhBdmhkRjE3OVk?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:08.643928+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "70aca428ae18479de6dc6765aa803ac28711810d0381446c1a4f0205526c5f5f",
-      "title": "[N잡 앱테크] KB Pay, 12월24일 'KB스타뱅킹 스타퀴즈' 오늘의 퀴즈 정답 - 잡포스트",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LdU9yd1RxN2lfNnFNYl91ZEs5ajdVcnFuSEFTYkk5aE5DMUNqZldGNG11YUZyS0pOVTdnTDNhSENNZUlzZFA0UXVBQ2NQZ2MyLW9JQnQ4LWthcWFwTjUtY0xGMkJMNzd2QnlMVmpB0gFyQVVfeXFMTXlwZTFIemZZc0F0TXY5cjRZbVNRS04zQ2l6Mnduc2JEZzZDVEhJN1hkenpBVHgybk9udklXX2xGTmh5MTh4UF9SWUxzcDNWYktReXdZbWFtcVhxTDRQTGpxc3RjOWZaczJuMnpPSG42U1hB?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:07.564119+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "30fc9920faff72a7440bc871df44133426a95e42593ac39b100dcce2b2e974c2",
-      "title": "카카오페이 퀴즈타임 정답 12월 24일, 고향사랑기부 답례품 금액은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuZ0c1WHlDUXAzZ2tMOHZieS00R21QTk5POEs4ZGZNMG5jV0M4VFF1bHk3NzZkZUZRVjdlMk1kZlJiYW1jU0xCWGtmam1wbVRFZmN5enV3?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:06.394763+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "05ea7c4e28d18c5ddb3d670e7095d947489b2c38f97c70361bdc41a19b01ccd2",
-      "title": "[N잡 앱테크] 신한 쏠퀴즈,12월 24일 오늘의 퀴즈 정답 - 잡포스트",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSVlOX1lwMFh1ZWtuM0RhXzF3Q2JESURpZ3pFTjI1TEtYalFmcTlPUkR2cHg5OVVqTk1LZ1JkeldUUHhWa3ZDOHRJNDhnOF9VNTg2akdQOEF0YXlOaXRlaDZzdlVsOFJPUjN2cml30gFyQVVfeXFMT3Y5Ull3NFl6S3pBbUM3V0NhWlRORFRnRk9mR2ZjbXBXb3hLRldZbFlIdS1aWUJMZGFuaWF5TEhnM3RlYXZadGNaZHh5SVZiUnJObUdNMWlUTElKUzJ3VnNRZHhob2FWYzdTaks4NjJ6amFn?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:05.143066+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "895d0d2a5648ea2c4c4d2511472e8364a3571791de926bec406ddb0178b9905d",
-      "title": "비트버니 퀴즈 12월 24일 정답은 - 남도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sMkZxR20wTVNoMmdyMDhFMWxvU0FmQlRtaWg3TFJrSzA1c29lUUpQdVNwWXRHdWdVR2pvY3RDbEtVMEJRMmdUSHdFM0FHZHd6bENPTVBBVDlubXlPeVY2M1pRVF9jVlN6R2Z3SdIBcEFVX3lxTE1kSE9fUVNwS05vODM5S082OTRTaExrUjBSQXNTV0hCZUU2LUE2VXR6WUlxMl80Tl9OS0h6LW8wMlNyQ3FmaGZpRV9uMmRLUDdCeERqOGZSZmpULVhLMy00TjdMazVOMXJzczJ2NmhuTFg?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:04.041851+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
-      "id": "a607cea2bc8608da3474bd1a0d5e6ea1c85722d69182f7e57ef10a23a3fe85f1",
-      "title": "토스 행운퀴즈 정답 12월 24일, KT 테이블오더 하25더DAY는? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45RG4xNWlpbXZRY1Y5MDdLVUlEa3h5eEZQaHhkb0ZsNDhKMFF1OHlpclBnUGtJU0Y5X01jRjc1Q2ZjeGw3YUwybVNsaUJRZWEyck5OSkNR?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2026-12-24T07:33:02.979264+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
-      "answer_hint": ""
-    },
-    {
       "id": "13e9b6648b948499faab2318dfe35487e1ad6c32d2315a7ef219c1736e379fea",
       "title": "대신증권, 양의 해 맞아 고객 1만명에 경품 증정 - 파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNFY3UTkzemZOclNBYWtrd2thTXU3NkZTWW1jSkNBS1VrQzdfdGhlNTdvRk9aLTdhT1ppdWltM09YTnJTM3lvZFhwTG1QUDRydnBET2QtR2xIdw?oc=5",
@@ -1270,16 +1290,6 @@
       "discovered_at": "2026-12-24T07:14:08.804134+00:00",
       "category": "퀴즈",
       "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "92b4d022e33a62643d6446e5a35830b4cd11ac21f30ec3ce443da052d830b697",
-      "title": "KB Pay 오늘의 퀴즈 정답 12월 24일, KB PRIME 체크카드 경품 아닌 것은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92dTBkczk2YnhuaThpbE1FQXFrbTRwakRXMUJaVmVVMHptQll6dVFkVEhuTHpJS3ZFbUV2Ml9IbENGbG04Zk5tYzFhei14dHBpeGwwa0R3?oc=5",
-      "source": "구글 뉴스 - 경품/퀴즈 이벤트",
-      "discovered_at": "2026-12-24T07:14:07.730291+00:00",
-      "category": "퀴즈",
-      "deadline": "2026-12-24",
       "answer_hint": ""
     }
   ]
