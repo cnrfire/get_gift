@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>앱테크 · 경품 이벤트 대시보드</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #273449;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --quiz: #8b5cf6;
+      --survey: #10b981;
+      --fcfs: #f43f5e;
+      --raffle: #f59e0b;
+      --benefit: #06b6d4;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 16px 14px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 1.25rem;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .updated-at {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .top-bar {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.92rem;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+
+    .view-toggle {
+      display: flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .view-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 7px 12px;
+      border-radius: 7px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .view-btn.active {
+      background: var(--accent);
+      color: #0f172a;
+    }
+
+    .category-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .category-pills::-webkit-scrollbar { display: none; }
+
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .pill.active {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent);
+    }
+    .pill-count {
+      background: var(--surface-2);
+      color: var(--muted);
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+    }
+    .pill.active .pill-count {
+      background: var(--accent);
+      color: #0f172a;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .cat-퀴즈 { background: var(--quiz); }
+    .cat-설문 { background: var(--survey); }
+    .cat-선착순 { background: var(--fcfs); }
+    .cat-추첨 { background: var(--raffle); color: #0f172a; }
+    .cat-가입혜택 { background: var(--benefit); color: #0f172a; }
+
+    /* List View */
+    .event-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: opacity 0.2s;
+    }
+    .card.done {
+      opacity: 0.52;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .deadline-tag {
+      background: rgba(244, 63, 94, 0.15);
+      color: #fda4af;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .hint-tag {
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.78rem;
+    }
+    .card-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+      word-break: keep-all;
+    }
+    .card-title:hover {
+      color: var(--accent);
+    }
+    .card-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .btn-link {
+      background: var(--accent);
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+    .btn-done {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .card.done .btn-done {
+      color: #6ee7b7;
+      border-color: #10b981;
+    }
+
+    /* Calendar View */
+    .calendar-wrap {
+      display: none;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .calendar-wrap.active {
+      display: flex;
+    }
+    .cal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+    }
+    .cal-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cal-nav button, .cal-mode-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .cal-month-label {
+      font-weight: 700;
+      font-size: 1rem;
+      min-width: 105px;
+      text-align: center;
+    }
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 4px;
+    }
+    .cal-dow {
+      text-align: center;
+      font-size: 0.76rem;
+      color: var(--muted);
+      padding: 4px 0;
+      font-weight: 600;
+    }
+    .cal-dow.sun { color: #fb7185; }
+    .cal-dow.sat { color: #60a5fa; }
+
+    .cal-cell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      min-height: 64px;
+      padding: 5px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cal-cell.empty {
+      background: transparent;
+      border-color: transparent;
+      cursor: default;
+    }
+    .cal-cell.today {
+      border-color: var(--accent);
+    }
+    .cal-cell.selected {
+      background: var(--surface-2);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+    .cal-day-num {
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .cal-dots {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3px;
+      align-items: center;
+    }
+    .cal-count-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: rgba(56, 189, 248, 0.2);
+      color: var(--accent);
+      padding: 1px 5px;
+      border-radius: 999px;
+    }
+    .cal-selected-header {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+    }
+
+    @media (max-width: 520px) {
+      .cal-cell { min-height: 54px; padding: 4px; }
+      .cal-day-num { font-size: 0.72rem; }
+      .view-btn { padding: 7px 10px; font-size: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎁 앱테크 · 경품 대시보드</h1>
+      <span class="updated-at" id="updatedAt">불러오는 중...</span>
+    </header>
+
+    <div class="controls">
+      <div class="top-bar">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="이벤트 제목, 출처, 경품 검색..."
+        />
+        <div class="view-toggle">
+          <button class="view-btn active" id="btnListView" type="button">📋 리스트</button>
+          <button class="view-btn" id="btnCalView" type="button">📅 월달력</button>
+        </div>
+      </div>
+
+      <div class="category-pills" id="categoryPills"></div>
+    </div>
+
+    <div id="listView" class="event-list"></div>
+
+    <div id="calendarView" class="calendar-wrap">
+      <div class="cal-header">
+        <div class="cal-nav">
+          <button id="prevMonthBtn" type="button">◀</button>
+          <span class="cal-month-label" id="calMonthLabel"></span>
+          <button id="nextMonthBtn" type="button">▶</button>
+          <button id="todayBtn" type="button">오늘</button>
+        </div>
+        <button id="calModeBtn" class="cal-mode-btn" type="button">기준: 마감일 우선</button>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="cal-selected-header" id="calSelectedHeader"></div>
+      <div id="calDayEvents" class="event-list"></div>
+    </div>
+  </div>
+
+  <script>
+    const CATEGORIES = ["전체", "퀴즈", "설문", "선착순", "추첨", "가입/혜택"];
+    const DONE_KEY = "get_gift_done_ids_v1";
+
+    let allEvents = [];
+    let activeCategory = "전체";
+    let searchQuery = "";
+    let currentView = "list"; // "list" | "calendar"
+    let calYear = new Date().getFullYear();
+    let calMonth = new Date().getMonth(); // 0-indexed
+    let selectedDate = toLocalDateStr(new Date());
+    let calDateMode = "deadline_first"; // "deadline_first" | "discovered"
+
+    function toLocalDateStr(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function getDoneSet() {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(DONE_KEY) || "[]"));
+      } catch {
+        return new Set();
+      }
+    }
+
+    function toggleDone(id) {
+      const done = getDoneSet();
+      if (done.has(id)) done.delete(id);
+      else done.add(id);
+      localStorage.setItem(DONE_KEY, JSON.stringify([...done]));
+      render();
+    }
+
+    function catClass(cat) {
+      return "cat-" + (cat || "추첨").replace("/", "");
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function eventDateKey(ev) {
+      if (calDateMode === "deadline_first" && ev.deadline) {
+        return ev.deadline;
+      }
+      if (ev.discovered_at) {
+        const d = new Date(ev.discovered_at);
+        if (!Number.isNaN(d.getTime())) return toLocalDateStr(d);
+      }
+      return "";
+    }
+
+    function getFilteredEvents() {
+      const q = searchQuery.trim().toLowerCase();
+      return allEvents.filter((ev) => {
+        if (activeCategory !== "전체" && ev.category !== activeCategory) return false;
+        if (!q) return true;
+        return (
+          (ev.title || "").toLowerCase().includes(q) ||
+          (ev.source || "").toLowerCase().includes(q) ||
+          (ev.answer_hint || "").toLowerCase().includes(q)
+        );
+      });
+    }
+
+    function renderCategoryPills() {
+      const q = searchQuery.trim().toLowerCase();
+      const baseFiltered = allEvents.filter((ev) => {
+        if (!q) return true;
+        return (
+          (ev.title || "").toLowerCase().includes(q) ||
+          (ev.source || "").toLowerCase().includes(q)
+        );
+      });
+
+      const counts = { "전체": baseFiltered.length };
+      for (const c of CATEGORIES.slice(1)) counts[c] = 0;
+      for (const ev of baseFiltered) {
+        const c = ev.category || "추첨";
+        counts[c] = (counts[c] || 0) + 1;
+      }
+
+      const container = document.getElementById("categoryPills");
+      container.innerHTML = CATEGORIES.map((cat) => {
+        const active = cat === activeCategory ? "active" : "";
+        return `<button class="pill ${active}" data-cat="${cat}" type="button">
+          ${escapeHtml(cat)} <span class="pill-count">${counts[cat] || 0}</span>
+        </button>`;
+      }).join("");
+
+      container.querySelectorAll(".pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.dataset.cat;
+          render();
+        });
+      });
+    }
+
+    function buildCardHtml(ev, doneSet) {
+      const isDone = doneSet.has(ev.id);
+      const discDate = ev.discovered_at ? toLocalDateStr(new Date(ev.discovered_at)) : "";
+      const deadlineHtml = ev.deadline
+        ? `<span class="deadline-tag">마감 ${escapeHtml(ev.deadline)}</span>`
+        : "";
+      const hintHtml = ev.answer_hint
+        ? `<span class="hint-tag">정답/힌트: ${escapeHtml(ev.answer_hint)}</span>`
+        : "";
+
+      return `
+        <article class="card ${isDone ? "done" : ""}">
+          <div class="card-top">
+            <div class="card-meta">
+              <span class="badge ${catClass(ev.category)}">${escapeHtml(ev.category || "추첨")}</span>
+              <span>${escapeHtml(ev.source)}</span>
+              ${discDate ? `<span>· ${discDate}</span>` : ""}
+              ${deadlineHtml}
+            </div>
+          </div>
+          <a class="card-title" href="${escapeHtml(ev.url)}" target="_blank" rel="noopener noreferrer">
+            ${escapeHtml(ev.title)}
+          </a>
+          ${hintHtml ? `<div>${hintHtml}</div>` : ""}
+          <div class="card-actions">
+            <a class="btn-link" href="${escapeHtml(ev.url)}" target="_blank" rel="noopener noreferrer">바로 응모/확인</a>
+            <button class="btn-done" type="button" onclick="toggleDone('${escapeHtml(ev.id)}')">
+              ${isDone ? "✓ 참여완료" : "참여 체크"}
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderListView(events, doneSet) {
+      const el = document.getElementById("listView");
+      if (!events.length) {
+        el.innerHTML = `<div class="empty-state">조건에 맞는 이벤트가 없습니다.</div>`;
+        return;
+      }
+      el.innerHTML = events.map((ev) => buildCardHtml(ev, doneSet)).join("");
+    }
+
+    function renderCalendarView(events, doneSet) {
+      document.getElementById("calMonthLabel").textContent = `${calYear}년 ${calMonth + 1}월`;
+      document.getElementById("calModeBtn").textContent =
+        calDateMode === "deadline_first" ? "기준: 마감일 우선" : "기준: 수집일 기준";
+
+      const byDate = {};
+      for (const ev of events) {
+        const key = eventDateKey(ev);
+        if (!key) continue;
+        if (!byDate[key]) byDate[key] = [];
+        byDate[key].push(ev);
+      }
+
+      const firstDay = new Date(calYear, calMonth, 1).getDay();
+      const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
+      const todayStr = toLocalDateStr(new Date());
+
+      const dows = ["일", "월", "화", "수", "목", "금", "토"];
+      let html = dows
+        .map((d, idx) => `<div class="cal-dow ${idx === 0 ? "sun" : idx === 6 ? "sat" : ""}">${d}</div>`)
+        .join("");
+
+      for (let i = 0; i < firstDay; i++) {
+        html += `<div class="cal-cell empty"></div>`;
+      }
+
+      for (let day = 1; day <= daysInMonth; day++) {
+        const dateStr = `${calYear}-${String(calMonth + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+        const list = byDate[dateStr] || [];
+        const classes = ["cal-cell"];
+        if (dateStr === todayStr) classes.push("today");
+        if (dateStr === selectedDate) classes.push("selected");
+
+        html += `
+          <div class="${classes.join(" ")}" data-date="${dateStr}">
+            <div class="cal-day-num">${day}</div>
+            <div class="cal-dots">
+              ${list.length ? `<span class="cal-count-badge">${list.length}건</span>` : ""}
+            </div>
+          </div>
+        `;
+      }
+
+      const grid = document.getElementById("calGrid");
+      grid.innerHTML = html;
+      grid.querySelectorAll(".cal-cell[data-date]").forEach((cell) => {
+        cell.addEventListener("click", () => {
+          selectedDate = cell.dataset.date;
+          renderCalendarView(events, doneSet);
+        });
+      });
+
+      const dayEvents = byDate[selectedDate] || [];
+      document.getElementById("calSelectedHeader").textContent =
+        `📌 ${selectedDate} 일정 (${dayEvents.length}건)`;
+      const dayContainer = document.getElementById("calDayEvents");
+      dayContainer.innerHTML = dayEvents.length
+        ? dayEvents.map((ev) => buildCardHtml(ev, doneSet)).join("")
+        : `<div class="empty-state">${selectedDate}에 해당하는 이벤트가 없습니다.</div>`;
+    }
+
+    function render() {
+      renderCategoryPills();
+      const filtered = getFilteredEvents();
+      const doneSet = getDoneSet();
+
+      const listEl = document.getElementById("listView");
+      const calEl = document.getElementById("calendarView");
+      document.getElementById("btnListView").classList.toggle("active", currentView === "list");
+      document.getElementById("btnCalView").classList.toggle("active", currentView === "calendar");
+
+      if (currentView === "list") {
+        listEl.style.display = "flex";
+        calEl.classList.remove("active");
+        renderListView(filtered, doneSet);
+      } else {
+        listEl.style.display = "none";
+        calEl.classList.add("active");
+        renderCalendarView(filtered, doneSet);
+      }
+    }
+
+    async function init() {
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        render();
+      });
+      document.getElementById("btnListView").addEventListener("click", () => {
+        currentView = "list";
+        render();
+      });
+      document.getElementById("btnCalView").addEventListener("click", () => {
+        currentView = "calendar";
+        render();
+      });
+      document.getElementById("prevMonthBtn").addEventListener("click", () => {
+        calMonth -= 1;
+        if (calMonth < 0) { calMonth = 11; calYear -= 1; }
+        render();
+      });
+      document.getElementById("nextMonthBtn").addEventListener("click", () => {
+        calMonth += 1;
+        if (calMonth > 11) { calMonth = 0; calYear += 1; }
+        render();
+      });
+      document.getElementById("todayBtn").addEventListener("click", () => {
+        const now = new Date();
+        calYear = now.getFullYear();
+        calMonth = now.getMonth();
+        selectedDate = toLocalDateStr(now);
+        render();
+      });
+      document.getElementById("calModeBtn").addEventListener("click", () => {
+        calDateMode = calDateMode === "deadline_first" ? "discovered" : "deadline_first";
+        render();
+      });
+
+      try {
+        const resp = await fetch("./data/events.json?t=" + Date.now());
+        if (!resp.ok) throw new Error("Failed to load events.json");
+        const data = await resp.json();
+        allEvents = data.events || [];
+        if (data.generated_at) {
+          const dt = new Date(data.generated_at);
+          document.getElementById("updatedAt").textContent =
+            `최근 업데이트: ${dt.toLocaleString("ko-KR")}`;
+        }
+      } catch (err) {
+        document.getElementById("updatedAt").textContent = "데이터 로드 실패";
+        console.error(err);
+      }
+      render();
+    }
+
+    init();
+  </script>
+</body>
+</html>

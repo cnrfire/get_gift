@@ -1,0 +1,45 @@
+# 자동 대상 탐색(Auto-Discovery) 소스 목록
+# type:
+#   - rss: RSS / Atom 피드 (뉴스, 블로그, 커뮤니티 피드 등)
+#   - html: 일반 웹페이지 내 이벤트/게시글 링크 자동 추출 (CSS selector 지정 가능)
+
+sources:
+  # 1. 경품·이벤트 전문 모음 사이트 & 커뮤니티 (비뉴스)
+  - name: "이벤트코리아 (경품/설문/SNS 이벤트)"
+    type: html
+    url: "https://events.kr/"
+    link_selector: "a[href*='event.php?id=']"
+    filter_by_keywords: false
+    enabled: true
+
+  - name: "클리앙 알뜰구매 (핫딜/포인트/이벤트)"
+    type: html
+    url: "https://www.clien.net/service/board/jirum"
+    link_selector: "a.list_subject"
+    filter_by_keywords: true
+    enabled: true
+
+  - name: "뽐뿌 재테크포럼 (앱테크/가입리워드/혜택)"
+    type: html
+    url: "https://www.ppomppu.co.kr/zboard/zboard.php?id=money"
+    link_selector: "a[href*='view.php?id=money']"
+    filter_by_keywords: true
+    enabled: true
+
+  - name: "뽐뿌 쿠폰게시판 (쿠폰/증정/할인)"
+    type: html
+    url: "https://www.ppomppu.co.kr/zboard/zboard.php?id=coupon"
+    link_selector: "a[href*='view.php?id=coupon']"
+    filter_by_keywords: false
+    enabled: true
+
+  # 2. 구글 뉴스 RSS 피드 (퀴즈 정답 / 신규가입 / 짠테크)
+  - name: "구글 뉴스 - 앱테크/퀴즈 정답"
+    type: rss
+    url: "https://news.google.com/rss/search?q=%EC%95%B1%ED%85%8C%ED%81%AC+%ED%80%B4%EC%A6%88+%EC%A0%95%EB%8B%B5+when:1d&hl=ko&gl=KR&ceid=KR:ko"
+    enabled: true
+
+  - name: "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드"
+    type: rss
+    url: "https://news.google.com/rss/search?q=(%EC%8B%A0%EA%B7%9C%EA%B0%80%EC%9E%85+OR+%EC%B9%B4%EC%B9%B4%EC%98%A4%EC%B1%84%EB%84%90+OR+%EC%B1%84%EB%84%90%EC%B6%94%EA%B0%80)+(%EC%BF%A0%ED%8F%B0+OR+%ED%8F%AC%EC%9D%B8%ED%8A%B8+OR+%EC%A6%9D%EC%A0%95)+when:1d&hl=ko&gl=KR&ceid=KR:ko"
+    enabled: true
