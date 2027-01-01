@@ -1,7 +1,327 @@
 {
-  "generated_at": "2027-01-01T03:49:48.134258+00:00",
-  "total": 284,
+  "generated_at": "2027-01-01T06:58:15.028850+00:00",
+  "total": 285,
   "events": [
+    {
+      "id": "29e2048144dedf93fb93c90894644572332d21fbd2cae312ea2c0c927a6d369f",
+      "title": "젝시믹스 새해 운동복 기획전, 10% 쿠폰과 카카오페이머니 할인 | is보험 토크 - 이즈보험",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WNlRQd0ItRWVTN1lFOEhBdEY4MXNOaVRVY0dPdkI4eXZpV1cwaHVScjNreDhydVlXakxndV9pbUlIUkZUbDRGSWtINURBckl5NHlHTFdwX25JN3lTa1lxek9B?oc=5",
+      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
+      "discovered_at": "2027-01-01T06:58:15.026656+00:00",
+      "category": "가입/혜택",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "7b7a54273e7eec5705b28f38cb97fa78fa96f82093a6b83aa66202f53cb16d7a",
+      "title": "신한 슈퍼SOL 쏠퀴즈 정답 1월 1일, 야구 수비 포지션 1번은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3NWktTG5YOURMX2pERWpoSmFDR3hzYU5qcmhTYmRlQVlfQjZhSnlqekZXVlIybnZTWHg4eDNHel9IN0t6WTkxbDktV3BCVHdVX1BkMjNB?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2027-01-01T06:58:15.025791+00:00",
+      "category": "퀴즈",
+      "deadline": "2027-01-01",
+      "answer_hint": ""
+    },
+    {
+      "id": "0cc29c924ec24f6c23248336e7b067b94363b23dca4003d672a2b7e9573046dc",
+      "title": "KB Pay 오늘의 퀴즈 정답 1월 1일, 2027년 소비 트렌드 키워드는? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HZ1pnRHJkWDk2R1d2TFI0SDM1YnhHWTQ2NVVqQ29xSGNmNWU0M241dWU3X1R5X0xPbm1Yb1NKNlptTEJIY0hWRGoyeVZzVVlZMGIyY0dR?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2027-01-01T06:58:15.024880+00:00",
+      "category": "퀴즈",
+      "deadline": "2027-01-01",
+      "answer_hint": ""
+    },
+    {
+      "id": "aef34ba0d8db040323e6cc1b1d43164f090c86f64d91d87024ee6880712f0a91",
+      "title": "카카오뱅크 AI 이모지 퀴즈 정답 1월 1일, 금융 관련 이모지가 뜻하는 낱말은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aYnRHNVJFMnJDdFFZMU9DeHJha296cWNRSHJ1NzVHaDNYenR3YWhjeU92YU9KQ0FOUVBQVkRxcmdKdWEtcXpTS0gxZUM2RWdxR0RlOFp3?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2027-01-01T06:58:15.023925+00:00",
+      "category": "퀴즈",
+      "deadline": "2027-01-01",
+      "answer_hint": ""
+    },
+    {
+      "id": "88f5faa114412c275c7a02879bcafd958d80a738d8890050a574fdb43f5a977a",
+      "title": "쏠퀴즈 정답 1월 1일 - bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42UDdRWktEVFppd3ZGUU9EWjQwLThnNkQ0RU1rSURvNmkyVm04dmFhN05aOUtvcDhIR1hrN1hCZ0Vvb3dtMTBuUjdhaDhJMV8xeG9jOFNkNTZ3M1FVWld6TmhoejM?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2027-01-01T06:58:15.023017+00:00",
+      "category": "퀴즈",
+      "deadline": "2027-01-01",
+      "answer_hint": ""
+    },
+    {
+      "id": "806dac72063083df71e2ca309a9053b32ef6ecb7ce3d7a7a719966e58cb1b5f5",
+      "title": "캐시워크 돈버는퀴즈 정답 1월 1일, 정관장 오늘끝딜 최대 할인율은? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TVZoaGNONDVDY24tdjdaVlg3ZjJVekZ4NVd1bm4xTjBUeHlhaDdoYWVXeFc1Wi1UVWctZTd3NUgwbFV1V2twSnRuX1BXQ0VoakdiczlB?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2027-01-01T06:58:15.018166+00:00",
+      "category": "퀴즈",
+      "deadline": "2027-01-01",
+      "answer_hint": ""
+    },
+    {
+      "id": "b4093c8b9e1aa6b37e2e698f7012999cdc7834d499e833d03ffdb046d099fb73",
+      "title": "1월 1일 나만의닥터·닥터나우 건강퀴즈 정답 - 비건뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzenBTbjl1TWg3S2VndmpsZGF5bzc4V2ctWjdkVkl5VnlRa0hUcmJ2U01FWnJoZlRYTGR3eHl5bHVfT2Z0ZXE2Wnc2R0FfTVNmeW41cVZWQm9fdHRWcFNBMlhhcW8wdw?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2027-01-01T06:58:15.017252+00:00",
+      "category": "퀴즈",
+      "deadline": "2027-01-01",
+      "answer_hint": ""
+    },
+    {
+      "id": "cff9b0a9e22aad5d9151c7375c9f106bf95693ea09c689780a3bb5aff77740bd",
+      "title": "비트버니 퀴즈 1월 1일 정답은 - 남도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwYktpME9maUJuMjRrei1BQThjX0xXOWgzMlc4YXJhNUYwRFprNF9nU0l5V1ppMDVaWkJjaWM2QXh2ckFsLWRaeHBiaGpieDhEMUktd1l6T3BHeVdPZlpDLW1aUGlqRmRsVk9nStIBcEFVX3lxTE5oWjlsUG52NGJGUllnTGxZMjNHQjZfbFJsaWZrTy1qalcwZjN0Zm9RQlAwNUhpNTl5UDhpbGZoQkJNcXpIRHdQbk1mOURyMW9xajJxaHJkTUtvUkpfbG9EZ2pxZ3ZmcjRlTXZMMll3Y1c?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2027-01-01T06:58:15.013961+00:00",
+      "category": "퀴즈",
+      "deadline": "2027-01-01",
+      "answer_hint": "남도일보"
+    },
+    {
+      "id": "cc6972fbc24845b1835b5dc52f90b64d71b9bde2ad463ebb35316ab63ee51daa",
+      "title": "KB스타뱅킹 스타퀴즈 정답 1월 1일, 2027년 휴일 총 일수는? - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBac2FueFBDTzJkTW9WRVFBcG5RRHNid1pvVmJyV3A5Z2ZxbGhySkN1eVBueHFoQkFSX0pjR3dyX01jalVtQ1Q1SkJaYjMxZGwxcTVpQkFR?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2027-01-01T06:58:15.003614+00:00",
+      "category": "퀴즈",
+      "deadline": "2027-01-01",
+      "answer_hint": ""
+    },
+    {
+      "id": "0e75619e6e18ad1aa9ec937278abe4ad50c2d450b63306174813e781685c925c",
+      "title": "KB 페이(KB Pay) '리브메이트', 1월 1일 금요일 자 '오늘의 퀴즈' 정답은?…출석체크·출첵플러스도 확인 - 비즈월드",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PV0hMcTlZVHZSWVJHSG1TdDB3bDhFZ0xUYWZ5YzNWcHA4Yk81ekdoQTItNi1FMW8zbkRpZERuTS1YWWR4ZktfWl9SV0pfTUkxTU8xRG1fb2lVQmktanlzc0NkMURGbG92UkVv?oc=5",
+      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
+      "discovered_at": "2027-01-01T06:58:15.000213+00:00",
+      "category": "퀴즈",
+      "deadline": "2027-01-01",
+      "answer_hint": ""
+    },
+    {
+      "id": "523813dd78625261833df75bbcad426f0149b88c746eab7b39120c22c93d137c",
+      "title": "토스 및 네이버 페이왕 관련 이벤트 공유용 게시글(재업)",
+      "url": "https://www.clien.net/service/board/jirum/19147202",
+      "source": "클리앙 알뜰구매 (핫딜/포인트/이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.996041+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "845ba1478e5c272151da01884c9d40b443200ff618d1aa8636f92ae754f04262",
+      "title": "[기본사회위원회] 기본사회위원회 - 경품: 커피 기프티콘 HOT",
+      "url": "https://events.kr/event.php?id=394",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.995138+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "7649a6e7c05055d439ba3b0066826740c6efb54849350399753052759928ae7e",
+      "title": "[(주)비엔엠컴퍼니] 제우스 PC방 크리스마스 이벤트 (투썸 케이크) - 경품: 투썸 스트로베리 초코 케이크 HOT",
+      "url": "https://events.kr/event.php?id=395",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.993298+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "02583b773c21915ebd51c5585e050a05dc1892a9bab98ecb09dd0dd3f206ec90",
+      "title": "[인사이더그램컴퍼니] [필터나라] 샤워기 필터 FILON F1·F3 무상 제공! 필터메이트 1기 모집 (~12/31) - 경품: FILON F1, F3 무상 제공 및 우수 서포터즈 1인에게 신세계상품권 10만 원권 증정 HOT",
+      "url": "https://events.kr/event.php?id=396",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.992195+00:00",
+      "category": "추첨",
+      "deadline": "2027-12-31",
+      "answer_hint": ""
+    },
+    {
+      "id": "5b03b5a065f5f621b6a2bec1336ec3347bdf055e275fc7d9926266e131ede304",
+      "title": "[GS건설] 2026, 연말 우체통 이벤트 - 경품: 1등(2명) 그랜드 인터컨티넨탈 서울 파르나스 웨이루 셰프 시그니처(2인) 식사권 2등(20명) 아웃백 기프트카드 5만 원권 3등 (30명) 투썸플레이스 스초생 HOT",
+      "url": "https://events.kr/event.php?id=398",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.991197+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "9a8c3e45e17a9032ac08064cef2908db2d4eadd43706d2875af2c8e287a476f7",
+      "title": "[연구개발특구진흥재단] ✨「특구人 초대석 EP.2」 유튜브 시청 인증 이벤트✨ - 경품: 메가커피 핫초코 HOT",
+      "url": "https://events.kr/event.php?id=402",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.990107+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "14ced97ae499523b6b7f5a1f4200f539831eb6e283e7df542375fa455798b230",
+      "title": "[말해보카] 회피뉴이어 | 뉴욕 왕복 항공권 추첨 이벤트 - 경품: 뉴욕 왕복 항공권 HOT",
+      "url": "https://events.kr/event.php?id=406",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.989054+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "8a0e82b0127243922ee3475b9cc4edebaaa5b112b1291072bca5586c7e96ee4b",
+      "title": "[지냄] 더 감로 성수점, 홍대점 인플루언서 모집 - 경품: 더 감로 성수점, 홍대점 1일 숙박권 HOT",
+      "url": "https://events.kr/event.php?id=179",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.987908+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "bb83f6c9eca91731e31b61ca53fa3726bf3cabdefed5d4de285e25aef8473fee",
+      "title": "[플러스메이커스] 기부도 구독하세요 HOT",
+      "url": "https://events.kr/event.php?id=212",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.986702+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "527f4bcd246b9f392d4272dffd04ffffabd23bae07b6370238926282efd67d91",
+      "title": "[주식회사 리매치] 라이브 방송 플랫폼 '릴라이브' 라이브 시청 EVENT <투썸 커피 쿠폰 증정> - 경품: 선착순 50명 투썸플레이스 커피 쿠폰 증정 HOT",
+      "url": "https://events.kr/event.php?id=337",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.985635+00:00",
+      "category": "선착순",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "8abbd2335f85dc15529ceded6c4a2cbd367ab89db186470817b0c8317048bcbb",
+      "title": "[지냄] [숙박권 이벤트] 성수동에서 꼭 가봐야 하는 호텔 - 경품: 더 감로 성수점 숙박권 HOT",
+      "url": "https://events.kr/event.php?id=379",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.984291+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "bc166fe4c659d771d91faf00c79c1392212c6dfad406fb421bf449f4b4aa3f57",
+      "title": "[지냄] THE GAMRO FOLLOW EVENT ☕️ - 경품: 스타벅스 TALL 아메리카노 기프티콘 10명 HOT",
+      "url": "https://events.kr/event.php?id=364",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.983206+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "8a757fe5e399acc80c205d41dc1a9013fb01a0fd4e767fc4d2290037f2ae03c1",
+      "title": "[산업교육연구소] [27.01.13] 2027년 기업 재생에너지 구매ㆍ조달 전략과 도입용량 최적화 세미나 HOT",
+      "url": "https://events.kr/event.php?id=372",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.982094+00:00",
+      "category": "추첨",
+      "deadline": "2027-01-13",
+      "answer_hint": ""
+    },
+    {
+      "id": "28f15cb717a97f43d6c3d006484511352b3d77546b26ce86ce7678790162e492",
+      "title": "[산업교육연구소] [27.01.14] R&D 대전환- AI 기반 자율실험실(Self-Driving Lab) 심층분석- 최적화 구축/활용/실습 5차 세미나 HOT",
+      "url": "https://events.kr/event.php?id=378",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.980979+00:00",
+      "category": "추첨",
+      "deadline": "2027-01-14",
+      "answer_hint": ""
+    },
+    {
+      "id": "13407c84dcc36361217f8fc7ccff3141036f52603e7d6497e94f97e31fed4a3c",
+      "title": "[산업교육연구소] [27.01.19] [피지컬 AI 혁신] 휴머노이드 대전환을 위한 로봇용 학습데이터 구축과 활용 세미나 HOT",
+      "url": "https://events.kr/event.php?id=388",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.979988+00:00",
+      "category": "추첨",
+      "deadline": "2027-01-19",
+      "answer_hint": ""
+    },
+    {
+      "id": "52bdcf1f3f93e5808a15fa2477b2e716cdf50363cecacb0020089775fe4c8904",
+      "title": "[디지털에볼루션] [질병관리청] 전지적 승관 시점 첫 방송 기념 댓글 이벤트 - 경품: 투썸플레이스 떠먹는 화이트 스초생 (40명) HOT",
+      "url": "https://events.kr/event.php?id=393",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.979018+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "a8d26326bea74fe7727c6426121bbf1aba9939a03ebaf0b3f9b30309768a0ccc",
+      "title": "[GS건설] 자이 입주민 크리스마스 이벤트 - 경품: 신세계상품권 5만 원권 HOT",
+      "url": "https://events.kr/event.php?id=401",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.977963+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "35365f4cc6fdab0ac22e6bc333fd6b7f8fe9cf301c3daba652275b8d68f02fa5",
+      "title": "[산업교육연구소] [27.01.22] [2027 태양광 산업 대전환] 주목해야 할 핵심 이슈 및 사업 기회 세미나 HOT",
+      "url": "https://events.kr/event.php?id=403",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.976892+00:00",
+      "category": "추첨",
+      "deadline": "2027-01-22",
+      "answer_hint": ""
+    },
+    {
+      "id": "042d121eac5a37eee155ae5affde22f4f457f3ab4d747ef18e8cad0446127b32",
+      "title": "[한화 건설부문] 한화포레나 브랜드 감사 이벤트 - 경품: 1등) 네스프레소 버츄오 팝 커피머신 (1명) 2등) 신세계백화점 상품권 5만원권 (3명) 3등) 네이버페이 상품권 5천원권 (10명) 특별상) 한화포레나 트래블 네임택 (30명) HOT",
+      "url": "https://events.kr/event.php?id=404",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.975918+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "24fc654eef7abc7c0b9895f3527b64d792935401be8bb7f665fd238fba575470",
+      "title": "[디지털에볼루션] [질병청 #이벤트] 성장일기 10부 OX 퀴즈 이벤트 - 경품: 크리스피 크림 (오리지널 글레이즈드+아메리카노) HOT",
+      "url": "https://events.kr/event.php?id=405",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.974828+00:00",
+      "category": "퀴즈",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "de8c371dc81f6f42642eda1c09be2abe037088ce5ad6b05ff61ab4a6bfd9e1c3",
+      "title": "[주식회사 미시즈모델] 2027 제14회 한복쇼모델 선발대회 참가자 모집",
+      "url": "https://events.kr/event.php?id=408",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.973755+00:00",
+      "category": "추첨",
+      "deadline": "",
+      "answer_hint": ""
+    },
+    {
+      "id": "cc45fb80afdcaa4c0555febe4bf13fe61aa9b8c93fad384223c8480c381b5cad",
+      "title": "🎁 회원가입만 하면 응모 끝! 다이소 상품권 5만 원 & 메가커피 총 220명 추첨!",
+      "url": "https://events.kr/event.php?id=407",
+      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
+      "discovered_at": "2027-01-01T06:58:14.963865+00:00",
+      "category": "가입/혜택",
+      "deadline": "",
+      "answer_hint": ""
+    },
     {
       "id": "06ad5617513050c106e13d103b1d46ae90e5eba407aa05ef67be4ee9be049a2e",
       "title": "NH농협은행, 새해 주택청약종합저축 신규 가입 경품 증정 - 동아일보",
@@ -10,26 +330,6 @@
       "discovered_at": "2027-01-01T03:49:48.130704+00:00",
       "category": "가입/혜택",
       "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "29e2048144dedf93fb93c90894644572332d21fbd2cae312ea2c0c927a6d369f",
-      "title": "젝시믹스 새해 운동복 기획전, 10% 쿠폰과 카카오페이머니 할인 | is보험 토크 - 이즈보험",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WNlRQd0ItRWVTN1lFOEhBdEY4MXNOaVRVY0dPdkI4eXZpV1cwaHVScjNreDhydVlXakxndV9pbUlIUkZUbDRGSWtINURBckl5NHlHTFdwX25JN3lTa1lxek9B?oc=5",
-      "source": "구글 뉴스 - 가입 포인트/쿠폰/카카오채널 리워드",
-      "discovered_at": "2027-01-01T03:49:48.129492+00:00",
-      "category": "가입/혜택",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "806dac72063083df71e2ca309a9053b32ef6ecb7ce3d7a7a719966e58cb1b5f5",
-      "title": "캐시워크 돈버는퀴즈 정답 1월 1일, 정관장 오늘끝딜 최대 할인율은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TVZoaGNONDVDY24tdjdaVlg3ZjJVekZ4NVd1bm4xTjBUeHlhaDdoYWVXeFc1Wi1UVWctZTd3NUgwbFV1V2twSnRuX1BXQ0VoakdiczlB?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2027-01-01T03:49:48.127975+00:00",
-      "category": "퀴즈",
-      "deadline": "2027-01-01",
       "answer_hint": ""
     },
     {
@@ -50,296 +350,6 @@
       "discovered_at": "2027-01-01T03:49:48.125734+00:00",
       "category": "퀴즈",
       "deadline": "2027-12-31",
-      "answer_hint": ""
-    },
-    {
-      "id": "7b7a54273e7eec5705b28f38cb97fa78fa96f82093a6b83aa66202f53cb16d7a",
-      "title": "신한 슈퍼SOL 쏠퀴즈 정답 1월 1일, 야구 수비 포지션 1번은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3NWktTG5YOURMX2pERWpoSmFDR3hzYU5qcmhTYmRlQVlfQjZhSnlqekZXVlIybnZTWHg4eDNHel9IN0t6WTkxbDktV3BCVHdVX1BkMjNB?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2027-01-01T03:49:48.124585+00:00",
-      "category": "퀴즈",
-      "deadline": "2027-01-01",
-      "answer_hint": ""
-    },
-    {
-      "id": "88f5faa114412c275c7a02879bcafd958d80a738d8890050a574fdb43f5a977a",
-      "title": "쏠퀴즈 정답 1월 1일 - bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42UDdRWktEVFppd3ZGUU9EWjQwLThnNkQ0RU1rSURvNmkyVm04dmFhN05aOUtvcDhIR1hrN1hCZ0Vvb3dtMTBuUjdhaDhJMV8xeG9jOFNkNTZ3M1FVWld6TmhoejM?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2027-01-01T03:49:48.123510+00:00",
-      "category": "퀴즈",
-      "deadline": "2027-01-01",
-      "answer_hint": ""
-    },
-    {
-      "id": "0cc29c924ec24f6c23248336e7b067b94363b23dca4003d672a2b7e9573046dc",
-      "title": "KB Pay 오늘의 퀴즈 정답 1월 1일, 2027년 소비 트렌드 키워드는? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HZ1pnRHJkWDk2R1d2TFI0SDM1YnhHWTQ2NVVqQ29xSGNmNWU0M241dWU3X1R5X0xPbm1Yb1NKNlptTEJIY0hWRGoyeVZzVVlZMGIyY0dR?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2027-01-01T03:49:48.122422+00:00",
-      "category": "퀴즈",
-      "deadline": "2027-01-01",
-      "answer_hint": ""
-    },
-    {
-      "id": "b4093c8b9e1aa6b37e2e698f7012999cdc7834d499e833d03ffdb046d099fb73",
-      "title": "1월 1일 나만의닥터·닥터나우 건강퀴즈 정답 - 비건뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzenBTbjl1TWg3S2VndmpsZGF5bzc4V2ctWjdkVkl5VnlRa0hUcmJ2U01FWnJoZlRYTGR3eHl5bHVfT2Z0ZXE2Wnc2R0FfTVNmeW41cVZWQm9fdHRWcFNBMlhhcW8wdw?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2027-01-01T03:49:48.121436+00:00",
-      "category": "퀴즈",
-      "deadline": "2027-01-01",
-      "answer_hint": ""
-    },
-    {
-      "id": "cff9b0a9e22aad5d9151c7375c9f106bf95693ea09c689780a3bb5aff77740bd",
-      "title": "비트버니 퀴즈 1월 1일 정답은 - 남도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwYktpME9maUJuMjRrei1BQThjX0xXOWgzMlc4YXJhNUYwRFprNF9nU0l5V1ppMDVaWkJjaWM2QXh2ckFsLWRaeHBiaGpieDhEMUktd1l6T3BHeVdPZlpDLW1aUGlqRmRsVk9nStIBcEFVX3lxTE5oWjlsUG52NGJGUllnTGxZMjNHQjZfbFJsaWZrTy1qalcwZjN0Zm9RQlAwNUhpNTl5UDhpbGZoQkJNcXpIRHdQbk1mOURyMW9xajJxaHJkTUtvUkpfbG9EZ2pxZ3ZmcjRlTXZMMll3Y1c?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2027-01-01T03:49:48.120414+00:00",
-      "category": "퀴즈",
-      "deadline": "2027-01-01",
-      "answer_hint": "남도일보"
-    },
-    {
-      "id": "aef34ba0d8db040323e6cc1b1d43164f090c86f64d91d87024ee6880712f0a91",
-      "title": "카카오뱅크 AI 이모지 퀴즈 정답 1월 1일, 금융 관련 이모지가 뜻하는 낱말은? - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aYnRHNVJFMnJDdFFZMU9DeHJha296cWNRSHJ1NzVHaDNYenR3YWhjeU92YU9KQ0FOUVBQVkRxcmdKdWEtcXpTS0gxZUM2RWdxR0RlOFp3?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2027-01-01T03:49:48.119463+00:00",
-      "category": "퀴즈",
-      "deadline": "2027-01-01",
-      "answer_hint": ""
-    },
-    {
-      "id": "0e75619e6e18ad1aa9ec937278abe4ad50c2d450b63306174813e781685c925c",
-      "title": "KB 페이(KB Pay) '리브메이트', 1월 1일 금요일 자 '오늘의 퀴즈' 정답은?…출석체크·출첵플러스도 확인 - 비즈월드",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PV0hMcTlZVHZSWVJHSG1TdDB3bDhFZ0xUYWZ5YzNWcHA4Yk81ekdoQTItNi1FMW8zbkRpZERuTS1YWWR4ZktfWl9SV0pfTUkxTU8xRG1fb2lVQmktanlzc0NkMURGbG92UkVv?oc=5",
-      "source": "구글 뉴스 - 앱테크/퀴즈 정답",
-      "discovered_at": "2027-01-01T03:49:48.118087+00:00",
-      "category": "퀴즈",
-      "deadline": "2027-01-01",
-      "answer_hint": ""
-    },
-    {
-      "id": "523813dd78625261833df75bbcad426f0149b88c746eab7b39120c22c93d137c",
-      "title": "토스 및 네이버 페이왕 관련 이벤트 공유용 게시글(재업)",
-      "url": "https://www.clien.net/service/board/jirum/19147202",
-      "source": "클리앙 알뜰구매 (핫딜/포인트/이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.117059+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "845ba1478e5c272151da01884c9d40b443200ff618d1aa8636f92ae754f04262",
-      "title": "[기본사회위원회] 기본사회위원회 - 경품: 커피 기프티콘 HOT",
-      "url": "https://events.kr/event.php?id=394",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.116085+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "7649a6e7c05055d439ba3b0066826740c6efb54849350399753052759928ae7e",
-      "title": "[(주)비엔엠컴퍼니] 제우스 PC방 크리스마스 이벤트 (투썸 케이크) - 경품: 투썸 스트로베리 초코 케이크 HOT",
-      "url": "https://events.kr/event.php?id=395",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.115026+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "02583b773c21915ebd51c5585e050a05dc1892a9bab98ecb09dd0dd3f206ec90",
-      "title": "[인사이더그램컴퍼니] [필터나라] 샤워기 필터 FILON F1·F3 무상 제공! 필터메이트 1기 모집 (~12/31) - 경품: FILON F1, F3 무상 제공 및 우수 서포터즈 1인에게 신세계상품권 10만 원권 증정 HOT",
-      "url": "https://events.kr/event.php?id=396",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.113803+00:00",
-      "category": "추첨",
-      "deadline": "2027-12-31",
-      "answer_hint": ""
-    },
-    {
-      "id": "5b03b5a065f5f621b6a2bec1336ec3347bdf055e275fc7d9926266e131ede304",
-      "title": "[GS건설] 2026, 연말 우체통 이벤트 - 경품: 1등(2명) 그랜드 인터컨티넨탈 서울 파르나스 웨이루 셰프 시그니처(2인) 식사권 2등(20명) 아웃백 기프트카드 5만 원권 3등 (30명) 투썸플레이스 스초생 HOT",
-      "url": "https://events.kr/event.php?id=398",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.112681+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "9a8c3e45e17a9032ac08064cef2908db2d4eadd43706d2875af2c8e287a476f7",
-      "title": "[연구개발특구진흥재단] ✨「특구人 초대석 EP.2」 유튜브 시청 인증 이벤트✨ - 경품: 메가커피 핫초코 HOT",
-      "url": "https://events.kr/event.php?id=402",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.111688+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "14ced97ae499523b6b7f5a1f4200f539831eb6e283e7df542375fa455798b230",
-      "title": "[말해보카] 회피뉴이어 | 뉴욕 왕복 항공권 추첨 이벤트 - 경품: 뉴욕 왕복 항공권 HOT",
-      "url": "https://events.kr/event.php?id=406",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.110141+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "8a0e82b0127243922ee3475b9cc4edebaaa5b112b1291072bca5586c7e96ee4b",
-      "title": "[지냄] 더 감로 성수점, 홍대점 인플루언서 모집 - 경품: 더 감로 성수점, 홍대점 1일 숙박권 HOT",
-      "url": "https://events.kr/event.php?id=179",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.108929+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "bb83f6c9eca91731e31b61ca53fa3726bf3cabdefed5d4de285e25aef8473fee",
-      "title": "[플러스메이커스] 기부도 구독하세요 HOT",
-      "url": "https://events.kr/event.php?id=212",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.107843+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "527f4bcd246b9f392d4272dffd04ffffabd23bae07b6370238926282efd67d91",
-      "title": "[주식회사 리매치] 라이브 방송 플랫폼 '릴라이브' 라이브 시청 EVENT <투썸 커피 쿠폰 증정> - 경품: 선착순 50명 투썸플레이스 커피 쿠폰 증정 HOT",
-      "url": "https://events.kr/event.php?id=337",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.106707+00:00",
-      "category": "선착순",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "8abbd2335f85dc15529ceded6c4a2cbd367ab89db186470817b0c8317048bcbb",
-      "title": "[지냄] [숙박권 이벤트] 성수동에서 꼭 가봐야 하는 호텔 - 경품: 더 감로 성수점 숙박권 HOT",
-      "url": "https://events.kr/event.php?id=379",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.105255+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "bc166fe4c659d771d91faf00c79c1392212c6dfad406fb421bf449f4b4aa3f57",
-      "title": "[지냄] THE GAMRO FOLLOW EVENT ☕️ - 경품: 스타벅스 TALL 아메리카노 기프티콘 10명 HOT",
-      "url": "https://events.kr/event.php?id=364",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.104183+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "8a757fe5e399acc80c205d41dc1a9013fb01a0fd4e767fc4d2290037f2ae03c1",
-      "title": "[산업교육연구소] [27.01.13] 2027년 기업 재생에너지 구매ㆍ조달 전략과 도입용량 최적화 세미나 HOT",
-      "url": "https://events.kr/event.php?id=372",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.103095+00:00",
-      "category": "추첨",
-      "deadline": "2027-01-13",
-      "answer_hint": ""
-    },
-    {
-      "id": "28f15cb717a97f43d6c3d006484511352b3d77546b26ce86ce7678790162e492",
-      "title": "[산업교육연구소] [27.01.14] R&D 대전환- AI 기반 자율실험실(Self-Driving Lab) 심층분석- 최적화 구축/활용/실습 5차 세미나 HOT",
-      "url": "https://events.kr/event.php?id=378",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.102000+00:00",
-      "category": "추첨",
-      "deadline": "2027-01-14",
-      "answer_hint": ""
-    },
-    {
-      "id": "13407c84dcc36361217f8fc7ccff3141036f52603e7d6497e94f97e31fed4a3c",
-      "title": "[산업교육연구소] [27.01.19] [피지컬 AI 혁신] 휴머노이드 대전환을 위한 로봇용 학습데이터 구축과 활용 세미나 HOT",
-      "url": "https://events.kr/event.php?id=388",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.100863+00:00",
-      "category": "추첨",
-      "deadline": "2027-01-19",
-      "answer_hint": ""
-    },
-    {
-      "id": "52bdcf1f3f93e5808a15fa2477b2e716cdf50363cecacb0020089775fe4c8904",
-      "title": "[디지털에볼루션] [질병관리청] 전지적 승관 시점 첫 방송 기념 댓글 이벤트 - 경품: 투썸플레이스 떠먹는 화이트 스초생 (40명) HOT",
-      "url": "https://events.kr/event.php?id=393",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.099676+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "a8d26326bea74fe7727c6426121bbf1aba9939a03ebaf0b3f9b30309768a0ccc",
-      "title": "[GS건설] 자이 입주민 크리스마스 이벤트 - 경품: 신세계상품권 5만 원권 HOT",
-      "url": "https://events.kr/event.php?id=401",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.098562+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "35365f4cc6fdab0ac22e6bc333fd6b7f8fe9cf301c3daba652275b8d68f02fa5",
-      "title": "[산업교육연구소] [27.01.22] [2027 태양광 산업 대전환] 주목해야 할 핵심 이슈 및 사업 기회 세미나 HOT",
-      "url": "https://events.kr/event.php?id=403",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.096989+00:00",
-      "category": "추첨",
-      "deadline": "2027-01-22",
-      "answer_hint": ""
-    },
-    {
-      "id": "042d121eac5a37eee155ae5affde22f4f457f3ab4d747ef18e8cad0446127b32",
-      "title": "[한화 건설부문] 한화포레나 브랜드 감사 이벤트 - 경품: 1등) 네스프레소 버츄오 팝 커피머신 (1명) 2등) 신세계백화점 상품권 5만원권 (3명) 3등) 네이버페이 상품권 5천원권 (10명) 특별상) 한화포레나 트래블 네임택 (30명) HOT",
-      "url": "https://events.kr/event.php?id=404",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.095663+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "24fc654eef7abc7c0b9895f3527b64d792935401be8bb7f665fd238fba575470",
-      "title": "[디지털에볼루션] [질병청 #이벤트] 성장일기 10부 OX 퀴즈 이벤트 - 경품: 크리스피 크림 (오리지널 글레이즈드+아메리카노) HOT",
-      "url": "https://events.kr/event.php?id=405",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.094406+00:00",
-      "category": "퀴즈",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "de8c371dc81f6f42642eda1c09be2abe037088ce5ad6b05ff61ab4a6bfd9e1c3",
-      "title": "[주식회사 미시즈모델] 2027 제14회 한복쇼모델 선발대회 참가자 모집",
-      "url": "https://events.kr/event.php?id=408",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.093315+00:00",
-      "category": "추첨",
-      "deadline": "",
-      "answer_hint": ""
-    },
-    {
-      "id": "cc45fb80afdcaa4c0555febe4bf13fe61aa9b8c93fad384223c8480c381b5cad",
-      "title": "🎁 회원가입만 하면 응모 끝! 다이소 상품권 5만 원 & 메가커피 총 220명 추첨!",
-      "url": "https://events.kr/event.php?id=407",
-      "source": "이벤트코리아 (경품/설문/SNS 이벤트)",
-      "discovered_at": "2027-01-01T03:49:48.091898+00:00",
-      "category": "가입/혜택",
-      "deadline": "",
       "answer_hint": ""
     },
     {
